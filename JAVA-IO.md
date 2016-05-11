@@ -4,9 +4,9 @@ java io的三种类型：
 
 [JAVA BIO](JAVA-IO#java-bio)
 
-JAVA NIO
+[JAVA NIO](JAVA-IO#java-nio)
 
-JAVA AIO
+[JAVA AIO](JAVA-IO#java-aio)
 
 先来个例子理解一下概念，以银行取款为例：
 
