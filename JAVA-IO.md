@@ -2,7 +2,7 @@ JAVA IO
 
 java io的三种类型：
 
-JAVA BIO
+[JAVA BIO](AVA-IO#java-bio)
 
 JAVA NIO
 
